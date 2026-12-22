@@ -15,7 +15,7 @@ pre-commit:
       glob: ".github/workflows/*.{yml,yaml}"
       run: actionlint {staged_files}
     typecheck:
-      glob: "{src,tests}/*.ts"
+      glob: "{src,tests,e2e}/*.ts"
       run: npm run typecheck
     gitleaks:
       run: gitleaks git --staged --redact

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Win Metta Pāḷi Lookup",
+  "version": "0.1.0",
+  "description": "Select an IAST or Myanmar-script Pāḷi word and see Myanmar definitions.",
+  "minimum_chrome_version": "116",
+  "permissions": ["contextMenus", "sidePanel", "storage"],
+  "host_permissions": ["https://app.winmetta.org/dict-data/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "side_panel": { "default_path": "sidepanel.html" }
+}

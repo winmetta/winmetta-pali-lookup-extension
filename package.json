@@ -1,13 +1,14 @@
 {
   "name": "winmetta-pali-lookup-extension",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "description": "Chrome and Edge extension: look up a selected Pāḷi word and see Myanmar definitions",
   "type": "module",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc -p tsconfig.check.json",
-    "test": "vitest run"
+    "build": "vite build",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:browser": "playwright test"
   },
   "license": "MIT",
   "repository": {
@@ -15,8 +16,15 @@
     "url": "git+https://github.com/winmetta/winmetta-pali-lookup-extension.git"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/chrome": "^0.3.10",
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@winmetta/pali-script": "0.1.1",
+    "@winmetta/pali-text": "https://github.com/winmetta/pali-myanmar-dictionaries/releases/download/v0.3.1/winmetta-pali-text-0.2.0.tgz"
   }
 }

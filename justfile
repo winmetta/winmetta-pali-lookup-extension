@@ -27,10 +27,15 @@ setup:
 build:
     npm run build
 
-# Run the Vitest suite once.
+# Run the Vitest unit tests once.
 [group('quality')]
 test:
     npm test
+
+# Build, then load the extension in Chromium and check the side panel (needs `npx playwright install chromium`).
+[group('quality')]
+test-browser: build
+    npm run test:browser
 
 # Type-check sources and tests (tsc --noEmit).
 [group('quality')]
@@ -44,7 +49,7 @@ lint:
 
 # Everything CI runs, in CI's order.
 [group('quality')]
-check: lint secrets-history test build
+check: lint secrets-history test test-browser
 
 # Scan staged changes for secrets (needs gitleaks).
 [group('quality')]

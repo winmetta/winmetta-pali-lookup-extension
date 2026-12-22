@@ -40,3 +40,6 @@ jobs:
         run: gitleaks git --redact --no-banner
       - run: npm test
       - run: npm run build
+      # Loads the built extension in Chromium; the data files are fixtures, so no network is used.
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
