@@ -12,7 +12,7 @@ A Chrome and Edge extension that looks up a selected Pāḷi word and shows Myan
 
 ## Layout and commands
 
-`src/` holds the TypeScript, `tests/` the Vitest tests. `just` lists the recipes; `just check` runs what CI runs (`npm ci`, `npm test`, `npm run typecheck`, `npm run build`).
+`src/` holds the TypeScript (`background.ts`: context menu; `sidepanel.ts`: the panel; `lookup.ts`: the data files), `public/manifest.json` the manifest, `tests/` the Vitest tests and `e2e/` the Playwright test of the built extension. `just` lists the recipes; `just check` runs what CI runs (`npm ci`, `npm test`, `npm run typecheck`, `npm run build`, `npm run test:browser`).
 
 ## Conventions
 

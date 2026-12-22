@@ -16,7 +16,7 @@ Select an IAST or Myanmar-script Pāḷi word on a web page in Chrome or Edge an
 ## Design
 
 - **Stack:** Manifest V3 and TypeScript; Vite when the extension needs bundling.
-- **Data:** static files under `https://app.winmetta.org/dict-data/<tag>/`, pinned to one dataset release. Refuse another headword key version.
+- **Data:** static files under `https://app.winmetta.org/dict-data/<tag>/`, pinned to one dataset release (`v0.2.1` now, `DATA_URL` in `src/lookup.ts` and `host_permissions`). Refuse another headword key version.
 - **Permissions:** `contextMenus`, `sidePanel`, `storage` and that data folder only. No page content beyond the selection.
 - **Privacy:** the selected text stays in the browser; the server sees only which data file was requested.
 - **Language:** Myanmar interface by default, with an English switch. New Myanmar wording gets the Gemini review.
